@@ -1,6 +1,6 @@
 package th.ac.sau.dti;
 
-public class SauMain {
+    public class SauMain {
     public static  void main(){
         SauTest01 obA = new SauTest01();
 
