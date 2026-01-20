@@ -19,4 +19,5 @@ public class Square {
     //Constructor
     //Empty Constructor
     public Square(){ }
+
 }

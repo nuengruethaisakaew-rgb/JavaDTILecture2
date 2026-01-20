@@ -25,5 +25,6 @@ public class DtiMain {
         ob2.calSquareArea();
         ob2.showSquareArea();
 
+
     }
 }

@@ -8,7 +8,5 @@ package th.ac.sau.dti;
 
         SauTest01 obC = new SauTest01(50);
 
-
-
     }
 }
